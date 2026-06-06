@@ -1,0 +1,2 @@
+# Meus-script
+.com
